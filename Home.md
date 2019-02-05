@@ -5,6 +5,7 @@
 1  Introduction
 1. [User Interface](User-Interface)
 2. [Example](Example)
+3. [Findings](Findings)
 
 
 ### Introduction
